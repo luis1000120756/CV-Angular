@@ -1,0 +1,12 @@
+<div class="min-h-screen flex flex-col">
+  <!-- Header -->
+  <app-header></app-header>
+
+  <!-- ContentPage-->
+   <div class="p-6">
+    <router-outlet></router-outlet>|
+   </div>
+
+  <!-- Footer -->
+  <app-footer [year]="year" class="fixed bottom-0 left-0 w-full"></app-footer>
+</div>

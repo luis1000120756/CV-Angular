@@ -1,0 +1,197 @@
+<section class="bg-gray-50 py-20" id="sobre-mi">
+  <div
+    class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center md:items-start gap-12"
+  >
+    <!-- Foto con efecto -->
+    <div class="flex-shrink-0 relative group">
+      <div
+        class="absolute inset-0 rounded-xl bg-blue-600 blur-2xl opacity-20 group-hover:opacity-30 transition"
+      ></div>
+      <img
+        src="assets/imageTwo.png"
+        alt="Foto de Luis Carlos Suárez"
+        class="w-64 h-auto md:w-72 object-contain rounded-xl shadow-lg border border-gray-200 relative z-10"
+      />
+    </div>
+
+    <!-- Texto -->
+    <div class="text-center md:text-left max-w-2xl">
+      <h2 class="text-4xl font-extrabold text-gray-900 mb-6 leading-tight">
+        👋 Hola, soy <span class="text-blue-600">Luis Carlos Suárez</span>
+      </h2>
+
+      <p class="text-lg text-gray-700 leading-relaxed mb-6">
+        Soy un <span class="font-semibold">desarrollador fullstack</span> con
+        pasión por la <span class="text-blue-600 font-medium">tecnología</span>,
+        el <span class="text-blue-600 font-medium">diseño</span> y la creación
+        de experiencias digitales que impacten positivamente.
+      </p>
+
+      <p class="text-lg text-gray-700 leading-relaxed mb-8">
+        Manejo herramientas como
+        <span class="font-semibold">Angular, Django, TailwindCSS</span> y me
+        motiva participar en proyectos donde la
+        <span class="italic">innovación</span> y la
+        <span class="italic">creatividad</span> se unen para generar soluciones
+        útiles y atractivas.
+      </p>
+
+      <!-- Mini cards de info -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 mb-10">
+        <div
+          class="bg-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition"
+        >
+          <i class="fas fa-laptop-code text-2xl text-blue-600 mb-2"></i>
+          <p class="text-sm font-medium text-gray-700">Frontend</p>
+        </div>
+        <div
+          class="bg-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition"
+        >
+          <i class="fas fa-database text-2xl text-blue-600 mb-2"></i>
+          <p class="text-sm font-medium text-gray-700">Backend</p>
+        </div>
+        <div
+          class="bg-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition"
+        >
+          <i class="fas fa-users text-2xl text-blue-600 mb-2"></i>
+          <p class="text-sm font-medium text-gray-700">Trabajo en equipo</p>
+        </div>
+      </div>
+
+      <!-- Botones -->
+      <div
+        class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start mb-12"
+      >
+        <button
+          (click)="goToContacts()"
+          class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg shadow-md hover:bg-blue-700 transition"
+        >
+          Contáctame
+        </button>
+
+        <a
+          href="assets/CV_LuisCarlos.pdf"
+          download
+          class="inline-block bg-gray-200 text-gray-800 px-6 py-3 rounded-lg shadow-md hover:bg-gray-300 transition"
+        >
+          📄 Descargar CV
+        </a>
+      </div>
+
+      <!-- Sección de Proyectos y Experiencia -->
+      <div class="text-left">
+        <h3 class="text-3xl font-extrabold text-gray-900 mb-8">
+          💻 Proyectos y Experiencia
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+          <!-- Proyecto -->
+          <div
+            class="bg-white shadow-md rounded-xl p-4 hover:shadow-lg transition transform hover:-translate-y-1"
+          >
+            <h4 class="text-lg font-semibold text-gray-800 mb-2">Tu Fondo</h4>
+            <p class="text-gray-600 text-sm mb-2">
+              Freelance integrando APIs y servicios en la empresa de
+              administración de fondos de empleados.
+            </p>
+            <p class="text-gray-600 text-sm mb-2 font-semibold">
+              Tecnologías: Laravel, PHP, Angular, TailwindCSS, GitHub, Azure
+              DevOps
+            </p>
+            <a
+              href="https://tufondo.com.co/"
+              target="_blank"
+              class="text-blue-600 font-medium hover:underline text-sm"
+            >
+              Visitar sitio
+            </a>
+          </div>
+
+          <!-- Otro Proyecto -->
+          <div
+            class="bg-white shadow-md rounded-xl p-4 hover:shadow-lg transition transform hover:-translate-y-1"
+          >
+            <h4 class="text-lg font-semibold text-gray-800 mb-2">
+              Induaseo / ABI
+            </h4>
+            <p class="text-gray-600 text-sm mb-2">
+              Soporte y desarrollo de software colaborando con Induaseo a través
+              de ABI.
+            </p>
+            <p class="text-gray-600 text-sm mb-2 font-semibold">
+              Tecnologías: Laravel, PHP, Django, Python, integración de APIs,
+              GitHub, Azure DevOps
+            </p>
+          </div>
+
+          <!-- Otro Proyecto -->
+          <div
+            class="bg-white shadow-md rounded-xl p-4 hover:shadow-lg transition transform hover:-translate-y-1"
+          >
+            <h4 class="text-lg font-semibold text-gray-800 mb-2">
+              Punto Cardinal / ABI
+            </h4>
+            <p class="text-gray-600 text-sm mb-2">
+              Desarrollo y soporte de software, integración de sistemas y
+              optimización de procesos.
+            </p>
+            <p class="text-gray-600 text-sm mb-2 font-semibold">
+              Tecnologías: Laravel, PHP, Angular, GitHub, Azure DevOps
+            </p>
+            <a
+              href="https://puntocardinal.com/"
+              target="_blank"
+              class="text-blue-600 font-medium hover:underline text-sm"
+            >
+              Visitar sitio
+            </a>
+          </div>
+
+          <!-- Proyecto virtual -->
+          <div
+            class="bg-white shadow-md rounded-xl p-4 hover:shadow-lg transition transform hover:-translate-y-1 col-span-1 sm:col-span-2 md:col-span-3"
+          >
+            <h4 class="text-lg font-semibold text-gray-800 mb-2">
+              Proyecto Virtual con Angular
+            </h4>
+            <p class="text-gray-600 text-sm mb-2">
+              Desarrollo de aplicación web de demostración con Angular,
+              TailwindCSS y consumo de APIs. Portafolio personal para mostrar
+              habilidades fullstack.
+            </p>
+          </div>
+
+          <!-- Resumen -->
+          <div
+            class="bg-white shadow-md rounded-xl p-4 hover:shadow-lg transition transform hover:-translate-y-1 col-span-1 sm:col-span-2 md:col-span-3"
+          >
+            <h4 class="text-lg font-semibold text-gray-800 mb-2">
+              Experiencia y Habilidades
+            </h4>
+            <p class="text-gray-600 text-sm mb-2">
+              Cuento con
+              <span class="font-semibold"
+                >3 años de experiencia desarrollando aplicaciones con Laravel y
+                PHP</span
+              >, con mayor expertise en backend. Además manejo:
+            </p>
+            <ul class="text-gray-600 text-sm list-disc list-inside">
+              <li>Frontend: Angular, HTML, CSS, TailwindCSS, JavaScript</li>
+              <li>
+                Backend: Django, Python, integración de APIs, Selenium para
+                automatización
+              </li>
+              <li>Inteligencia artificial: LangChain y LLM con Python</li>
+              <li>
+                Control de versiones y colaboración: GitHub y Azure DevOps
+              </li>
+              <li>
+                Habilidades adicionales: desarrollo freelance, soporte técnico y
+                trabajo en equipo
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

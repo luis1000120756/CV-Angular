@@ -1,0 +1,63 @@
+<nav class="bg-white shadow-md fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <!-- Logo o Nombre -->
+    <a
+      href="#home"
+      routerLink="/CV/Home"
+      class="text-2xl font-bold text-blue-600 tracking-wide hover:text-blue-700 transition"
+    >
+      MiCV
+    </a>
+
+    <!-- Links -->
+    <ul class="hidden md:flex gap-8 text-gray-700 font-medium">
+      <li *ngFor="let link of links">
+        <a
+          [routerLink]="link.url"
+          routerLinkActive="text-blue-600 font-bold"
+          class="hover:text-blue-600 transition"
+          >{{ link.label }}</a
+        >
+      </li>
+    </ul>
+
+    <!-- Botón de contacto destacado -->
+    <button
+      (click)="goToContacts()"
+      class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg shadow-md hover:bg-blue-700 transition"
+    >
+      Contáctame
+    </button>
+
+    <!-- Menú móvil -->
+    <button class="md:hidden text-gray-700 focus:outline-none" id="menu-btn">
+      <!-- Icono hamburguesa -->
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="h-6 w-6"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M4 6h16M4 12h16M4 18h16"
+        />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Menú móvil desplegable -->
+  <div class="md:hidden hidden px-6 pb-4" id="mobile-menu">
+    <ul
+      class="flex flex-col gap-4 text-gray-700 font-medium"
+      *ngFor="let link of links"
+    >
+      <li *ngFor="let link of links">
+        <a [href]="" class="hover:text-blue-600 transition">{{ link.label }}</a>
+      </li>
+    </ul>
+  </div>
+</nav>
